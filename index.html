@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Echoes of Awakening</title>
+<meta name="claude:search" content="Webseite zum Pixel-Rollenspiel Echoes of Awakening. Ein Trailer öffnet sich zuerst und lässt sich überspringen, danach kommen Story, Info und Download für Windows. Dunkle Nachtfarben, goldenes Logo, Bilder aus dem Spiel.">
+<meta name="description" content="Ein Pixel-Rollenspiel für Windows. In Menschen leben Echos uralter Wesen. Bannst du sie, oder lässt du sie erwachen?">
+<meta property="og:title" content="Echoes of Awakening">
+<meta property="og:description" content="Ein Pixel-Rollenspiel für Windows. Trailer, Geschichte und kostenloser Download.">
+<meta property="og:image" content="https://haxced1337.github.io/echoes-of-awakening/bilder/teilen.jpg">
+<meta name="theme-color" content="#0b0f22">
+<link rel="icon" href="bilder/logo.png">
+<style>
+@font-face{font-family:Alagard;src:url(alagard.ttf);font-display:swap}
+:root{color-scheme:dark;--nacht:#0b0f22;--tief:#070a17;--gold:#f0b75e;--echo:#4fe3e0;--text:#efe6d2;--leise:#b9b6c4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--nacht);color:var(--text);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3,.k,nav a,nav button{font-family:Alagard,Georgia,serif;font-weight:400}
+h2{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0 0 20px;color:var(--gold);text-wrap:balance}
+h3{font-size:25px;line-height:1.1;margin:0 0 6px;color:var(--text)}
+p{margin:0 0 16px;max-width:62ch}
+a{color:var(--echo)}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--echo);outline-offset:3px}
+.k{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:8px 28px;font-size:24px;line-height:1;text-decoration:none;cursor:pointer;color:var(--text);background:#18203f;border:0;box-shadow:0 -4px #3b4a80,0 4px #3b4a80,-4px 0 #3b4a80,4px 0 #3b4a80,0 8px #04060e;margin:4px}
+.k:hover{background:#24305c}
+.k:active{transform:translateY(3px)}
+.k.haupt{background:var(--gold);color:#23140a;box-shadow:0 -4px #ffe1a0,0 4px #a9652a,-4px 0 #d08a3c,4px 0 #d08a3c,0 8px #04060e}
+.k.haupt:hover{background:#ffcd7c}
+nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:center;gap:clamp(2px,3vw,28px);height:56px;background:var(--tief);border-bottom:4px solid #18203f}
+nav a,nav button{display:flex;align-items:center;height:44px;padding:0 10px;font-size:21px;color:var(--text);text-decoration:none;background:none;border:0;cursor:pointer}
+nav a:hover,nav button:hover{color:var(--echo)}
+.held{position:relative;display:grid;place-items:start center;height:min(100svh,1080px);min-height:560px;overflow:hidden;text-align:center;background:url(bilder/held.jpg) 47% 100%/cover}
+.held video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:47% 100%}
+.held::after{content:"";position:absolute;inset:0;background:linear-gradient(#0b0f22b0,#0b0f2266 50%,#0b0f2200 66%,#0b0f2200 88%,var(--nacht))}
+.held>div{position:relative;z-index:1;padding:clamp(28px,6vh,64px) 20px 20px}
+.held img{width:min(560px,84vw,70vh);margin:0 auto 10px}
+.held h1{margin:0}
+.held p{margin:0 auto 26px;font-size:clamp(18px,2.6vw,22px);text-shadow:0 2px 0 #04060e,0 0 14px #04060e}
+.reihe{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.band{padding:clamp(56px,9vw,112px) max(5vw,20px)}
+.innen{max-width:1160px;margin:auto}
+.zwei{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,64px);align-items:center}
+.zwei+.zwei{margin-top:clamp(40px,7vw,88px)}
+.zwei img,.bilder img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.um img{order:2}
+.tief{background:var(--tief)}
+.bilder{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:clamp(36px,6vw,72px)}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:2px solid #1d2648;vertical-align:top}
+th{font-weight:600;color:var(--echo);width:8.5em}
+.laden{text-align:center;background:linear-gradient(#0b0f22ee,#0b0f2266 45%,#070a17f5),url(bilder/welt.jpg) center/cover}
+.laden p,.laden ol{margin-inline:auto}
+.laden .k{font-size:30px;min-height:68px;padding:10px 38px;margin-bottom:22px}
+.laden ol{max-width:560px;text-align:left;padding:20px 24px 20px 44px;background:#0b0f22e0}
+footer{padding:36px max(5vw,20px);background:var(--tief);color:var(--leise);font-size:15px}
+footer p{max-width:80ch}
+#vorspann{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;margin:0;background:#000;color:var(--text)}
+#vorspann video{width:100%;height:100%;object-fit:contain;display:block}
+#weiter{position:absolute;right:max(20px,env(safe-area-inset-right));bottom:max(24px,env(safe-area-inset-bottom));font-size:20px;min-height:46px;padding:6px 18px}
+#start{position:absolute;inset:0;width:100%;height:100%;border:0;cursor:pointer;color:var(--text);background:linear-gradient(#070a1766,#070a17cc),url(bilder/nacht.jpg) center/cover;font:20px/1.4 inherit}
+#start b{display:block;width:92px;height:92px;margin:0 auto 20px;background:var(--gold);clip-path:polygon(12% 0,30% 0,30% 12%,48% 12%,48% 24%,66% 24%,66% 36%,84% 36%,84% 64%,66% 64%,66% 76%,48% 76%,48% 88%,30% 88%,30% 100%,12% 100%)}
+#start span{font:clamp(28px,5vw,40px)/1.1 Alagard,serif;display:block;margin-bottom:6px}
+#start[hidden]{display:none}
+@media(max-width:760px){.zwei{grid-template-columns:minmax(0,1fr)}.um img{order:0}.bilder{grid-template-columns:repeat(2,minmax(0,1fr))}body{font-size:16px}nav a,nav button{font-size:19px;padding:0 8px}}
+@media(max-width:480px){.held .reihe{gap:10px}.held .k{font-size:19px;padding:8px 13px;min-height:48px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.held video{display:none}}
+</style>
+</head>
+<body>
+<dialog id="vorspann" aria-label="Trailer">
+  <video id="film" playsinline preload="none" poster="bilder/nacht.jpg"></video>
+  <button id="start" type="button"><b></b><span>Trailer ansehen</span>72 Sekunden, mit Ton</button>
+  <button id="weiter" class="k" type="button">Überspringen</button>
+</dialog>
+
+<header class="held" id="oben">
+  <video src="held.mp4" autoplay muted loop playsinline aria-hidden="true"></video>
+  <div>
+    <h1><img src="bilder/logo.png" width="560" height="300" alt="Echoes of Awakening"></h1>
+    <p>Ein Rollenspiel in Pixeln. Für Windows, kostenlos.</p>
+    <div class="reihe">
+      <a class="k" href="#info">Info</a>
+      <a class="k" href="#story">Story</a>
+      <a class="k haupt" href="#download">Download</a>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Seite">
+  <button type="button" id="nochmal">Trailer</button><a href="#story">Story</a><a href="#info">Info</a><a href="#download">Download</a>
+</nav>
+
+<main>
+<section class="band" id="story"><div class="innen">
+  <div class="zwei">
+    <div>
+      <h2>Je lauter ein Echo wird, desto leiser wird der Mensch</h2>
+      <p>Vor langer Zeit zerbrachen sich die alten Wesen selbst, um etwas Schlimmes einzusperren. Ihre Splitter leben in Menschen weiter. Man nennt sie Echos.</p>
+      <p>Ein Echo gibt Kraft. Aber es will auch etwas, und irgendwann redet es lauter als der Mensch, in dem es wohnt.</p>
+    </div>
+    <img src="bilder/echo.jpg" alt="Yuma steht nachts am Teich, hinter ihm leuchtet sein Echo türkis" loading="lazy">
+  </div>
+  <div class="zwei um">
+    <img src="bilder/dorf.jpg" alt="Yuma läuft am Abend durch das Dorf Lindenrast" loading="lazy">
+    <div>
+      <h3>Yuma hört, was andere nicht hören</h3>
+      <p>Fast überall fürchtet man Echoträger wie Yuma. Nur ein kleines Dorf lässt sie bleiben: Lindenrast. Dort gibt es Eintopf, einen Teich und Nachbarn, die zu viel fragen.</p>
+    </div>
+  </div>
+  <div class="zwei">
+    <div>
+      <h3>Dann verschwindet ein Kind</h3>
+      <p>Und jede Nacht rückt der Wald ein Stück näher. Yuma geht hinein. Was dort wartet, kannst du bannen oder erwachen lassen. Beides hat Folgen, und niemand nimmt dir die Entscheidung ab.</p>
+    </div>
+    <img src="bilder/tor.jpg" alt="Yuma steht nachts vor einem zugewachsenen Tor im Wald" loading="lazy">
+  </div>
+</div></section>
+
+<section class="band tief" id="info"><div class="innen">
+  <div class="zwei">
+    <img src="bilder/kampf.jpg" alt="Kampf im Nachtwald, ein Wirbel mit Blitzen trifft die Gegner" loading="lazy">
+    <div>
+      <h2>Kämpfe, bei denen die Stellung zählt</h2>
+      <p>Du wählst Attacken in Ruhe aus und weichst Angriffen im richtigen Moment aus. Schläge schieben Gegner weg, Wind zieht sie zusammen, und Feuer oder Blitze springen über. Wer Gegner klug stellt, trifft sie alle auf einmal.</p>
+    </div>
+  </div>
+  <div class="zwei">
+    <div>
+      <h3>Eine Welt, die sich merkt, was du tust</h3>
+      <p>Leute reden anders mit dir, je nachdem, wie du dich entschieden hast. Es gibt Rätsel, versteckte Wege, Tag und Nacht und mehr als ein Ende.</p>
+      <h3>Eigene Musik</h3>
+      <p>32 Stücke gehören zum Spiel. Fast alle wachsen aus derselben Melodie.</p>
+    </div>
+    <table>
+      <tr><th>Läuft auf<td>Windows, 64 Bit</tr>
+      <tr><th>Spieler<td>Einer</tr>
+      <tr><th>Sprache<td>Deutsch</tr>
+      <tr><th>Steuerung<td>Tastatur oder Controller, frei belegbar</tr>
+      <tr><th>Speichern<td>Automatisch und von Hand</tr>
+      <tr><th>Stand<td>Erste spielbare Version, die Geschichte lässt sich bis zum Ende spielen</tr>
+    </table>
+  </div>
+  <div class="bilder">
+    <img src="bilder/hafen.jpg" alt="Yuma im Hafendorf" loading="lazy">
+    <img src="bilder/schnee.jpg" alt="Kampf im Schnee gegen einen Schneewolf" loading="lazy">
+    <img src="bilder/feuer.jpg" alt="Kampf gegen ein Feuerwesen" loading="lazy">
+    <img src="bilder/nacht.jpg" alt="Leuchtende Splitter fallen nachts auf Lindenrast" loading="lazy">
+    <img src="bilder/ausweichen.jpg" alt="Yuma weicht einem Angriff aus" loading="lazy">
+    <img src="bilder/welt.jpg" alt="Blick über die Wiesen vor Lindenrast" loading="lazy">
+  </div>
+</div></section>
+
+<section class="band laden" id="download"><div class="innen">
+  <h2>Spiel herunterladen</h2>
+  <a class="k haupt" id="laden" href="https://github.com/haxced1337/echoes-of-awakening/releases/latest/download/Echoes-of-Awakening.zip">Download für Windows</a>
+  <p>Kostenlos, ZIP-Datei mit 86 MB. Auf dem Handy läuft das Spiel nicht.</p>
+  <ol>
+    <li>ZIP-Datei entpacken.</li>
+    <li>„Echoes of Awakening.exe“ doppelt anklicken.</li>
+    <li>Windows warnt vielleicht, weil das Spiel nicht signiert ist. Über „Weitere Informationen“ und „Trotzdem ausführen“ startet es.</li>
+  </ol>
+</div></section>
+</main>
+
+<footer><div class="innen">
+  <p>Ein privates Hobbyprojekt. Bilder, Erzählerstimme, Geräusche und Code sind mit Hilfe von KI entstanden. Die Szenen im Trailer sind mit den Figuren und Karten aus dem Spiel gedreht, bei den Kämpfen mit näherer Kamera und mehr Licht.</p>
+  <p>Schrift: Alagard von Hewett Tsoi. Klänge der Musik: MuseScore General von S. Christian Collins. Gebaut mit der Godot Engine. Alle Lizenzen liegen dem Spiel bei.</p>
+</div></footer>
+
+<script>
+{
+  const $ = id => document.getElementById(id), kasten = $('vorspann'), film = $('film'), start = $('start');
+  const zeige = async () => {
+    if (!film.src) film.src = innerWidth * devicePixelRatio > 1400 && innerWidth > 900 ? 'trailer.mp4' : 'trailer-klein.mp4';
+    film.currentTime = 0;
+    if (!kasten.open) kasten.showModal();
+    $('weiter').focus();
+    // Ohne Klick erlaubt der Browser keinen Ton, dann kommt der große Startknopf.
+    try { await film.play(); start.hidden = true; } catch { start.hidden = false; }
+  };
+  kasten.addEventListener('close', () => film.pause());
+  film.addEventListener('ended', () => kasten.close());
+  $('weiter').onclick = () => kasten.close();
+  $('nochmal').onclick = start.onclick = zeige;
+  let gesehen = location.hash;
+  try { gesehen ||= sessionStorage.gesehen; sessionStorage.gesehen = 1; } catch {}
+  if (!gesehen) zeige();
+}
+</script>
+</body>
+</html>
